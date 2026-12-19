@@ -13,8 +13,8 @@ jobs:
     - name: Download Base GSI
       run: |
         mkdir -p out
-        wget -O out/system.img https://github.com/ponces/treble_build_pe/releases/download/v13.0/system-squeak-arm64-ab-vndklite-vanilla.img.xz
-        xz -d out/system.img.xz
+        wget -O out/system.img.xz https://github.com/ponces/treble_build_pe/releases/download/v2023.07.13-plus/PixelExperience_Plus_arm64-ab-13.0-20230713-UNOFFICIAL.img.xz
+xz -d out/system.img.xz
         ls -lh out/
 
     - name: Custom Patch For Hot 30
